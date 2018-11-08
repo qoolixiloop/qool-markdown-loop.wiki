@@ -1,4 +1,4 @@
-# qool-markdown-loop.wiki
+## qool-markdown-loop.wiki
 
 
 ### 💖 Welcome Dear Friend!  
@@ -8,7 +8,7 @@
 * :sparkles:
 
 
-### ⏳ TL;DR Browser navigation with Grip running
+### ⏳ TL;DR
 * Tip: Start grip in a parent directory of all the markdown files you want to work on.
 * Reason: When using Grip to preview your markdown files in your browser you can only
      access markdown files in the directory in which you started Grip as well as all its
@@ -23,8 +23,7 @@
 
 ### Browser URLs to access the files
 > Below is the GitHub file structure of this repository as well as the
-> corresponding file structure on my local computer.  
-> Locally I have an additional directory SCRATCHPAD.      
+> corresponding file structure on my local computer. Locally I have an additional directory SCRATCHPAD.      
 > (which is not on GitHub thanks to my .gitignore file).
     
 > * when starting Grip in the SCRATCHPAD directory, I can only access the file
