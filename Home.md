@@ -30,7 +30,7 @@ Welcome to the qool-markdown-loop wiki!
 > | Links to repositories          | Contents
 > |:-------------------------------| :----------------------------------------| 
 > [qool-helloworld-loop][101]      | My personal project descriptons
-> [qool-helloworld-loop.wiki][102] | This site: links to all other repositories
+> [qool-helloworld-loop.wiki][102] | More general topics
 > [qool-angular2-loop][201]        | Client side code of strategy game
 > [qool-angular2-loop.wiki][202]   | Comments and language specific resources
 > [qool-awk-loop][301]             | Code snippets
