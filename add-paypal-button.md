@@ -12,10 +12,6 @@
 I am going to show you, how to add a **paypal-button** to your GitHub webpage.
 
 
-[[/blob/master/pictures/Paypal_1.png]]
-[[blob/master/pictures/Paypal_1.png]]
-
-
 ![add account][51]
 ![add account][52]
 ![add account][53]
