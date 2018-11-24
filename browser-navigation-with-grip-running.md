@@ -60,6 +60,22 @@
 > </details>
 
 
+### 🌎 Links
+> Please click the button below if you would like to navigate to other pages of
+this repository.
+> <details>
+> <summary> 📖 click me to see the links </summary>
+> 🌎 
+>
+> [Markdown Code: useful Links and tip how to access raw markdown files][1001]  
+> [Markdown Wiki: Home][1002]  
+> [Markdown Wiki: how to add a paypal button][1004]  
+> [Markdown Wiki: how to add aligned images][1005]  
+>
+> 🌎 
+> </details>
+
+
 ### 💻 About me
 > My name is Roland Benz, I live in Zurich , Switzerland and decided spontaneously to dedicate my time and knowledge to some projects on GitHub. By clicking the button below you will get all the necessary information with respect to hiring and donations.
 >
