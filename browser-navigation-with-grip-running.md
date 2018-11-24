@@ -1,70 +1,63 @@
 <h1 align="center"> qool-markdown-loop.wiki </h1>
-<h2 align="center"> How to Navigate within your Browser with 'GRIP' Markdown-Viewer running </h2>
+<h2 align="center"> How to navigate within your Browser with 'GRIP' Markdown-Viewer running </h2>
 
 
 ### 💖 Welcome Dear Friend!  
-* you are visiting the qoolixiloop markdown wiki 
-* read on if you like to find out how you can profit from this page
-* enjoy!
-* :sparkles:
+> You are visiting the qoolixiloop **Markdown Wiki**. Please read on, if you like to find out, how you can profit from it.  
+> Enjoy!  
+> :sparkles:
 
 
 ### ⏳ TL;DR
-* Tip: Start grip in a parent directory of all the markdown files you want to work on.
-* Reason: When using Grip to preview your markdown files in your browser you can only
-     access markdown files in the directory in which you started Grip as well as all its
-     subdirectories. 
-* Not clear?: Then have a look at the example
+> It is kind of a spoiler for the rest of this page, but the best way to start the **Grip** markdown preview, is in a parent directory of all the markdown files you want to work on. Because Grip is searching for all markdown files within this path, it should therefore not be somewhere near the root directory, with millions of files.  
 
 
 ### 📚 Example
-<details>
-<summary>📖  View example</summary>
-
-
-### Browser URLs to access the files
-> Below is the GitHub file structure of this repository as well as the
-> corresponding file structure on my local computer. Locally I have an additional directory SCRATCHPAD.      
-> (which is not on GitHub thanks to my .gitignore file).
-    
+> Below, I have prepared a small example. Please click the button and take a look, if you struggle to make it work.  
+> <details>
+> <summary>📖  View example</summary>
+> 📚
+>
+> ### Browser URLs to access the files
+> Below is the GitHub file structure of this repository as well as the corresponding file structure on my local computer. Locally, I have an additional directory SCRATCHPAD (which is not on GitHub thanks to my .gitignore file).  
 > * when starting Grip in the SCRATCHPAD directory, I can only access the file
->        Scratch_1.md
+> > Scratch_1.md  
 > * When starting Grip in the qoolixiloop_at_github directory I can access all
->      the files down the tree, namely   
->        Home.md,  
->        browser-navigation-with-grip-running.md,   
->        Scratch_1.md,   
->        README.md   
->   * I can open a browser tab for each file I am working on as follows:   
->          http://localhost:6419/qool-markdown-loop.wiki/Home.md   
->          http://localhost:6419/qool-markdown-loop.wiki/browser-navigation-with-grip-running.md   
->          http://localhost:6419/qool-markdown-loop/SCRATCHPAD/Scratch_1.md   
->          http://localhost:6419/qool-markdown-loop/README.md   
-
-
-#### structure on github
-    https://github.com/qoolixiloop
-    | https://github.com/qoolixiloop/qool-markdown-loop/wiki
-    | | https://github.com/qoolixiloop/qool-markdown-loop/wiki
-    | | https://github.com/qoolixiloop/qool-markdown-loop/wiki/browser-navigation-with-grip-running
-    | https://github.com/qoolixiloop/qool-markdown-loop
-    | | https://github.com/qoolixiloop/qool-markdown-loop/blob/master/README.md
-
-
-#### local structure
-    qoolixiloop_at_github/                                                                                                                             
-    | qool-markdown-loop.wiki/                                                                                                                      
-    | | Home.md                                                                                                                                     
-    | | browser-navigation-with-grip-running.md                                                                                                     
-    | qool-markdown-loop/                                                                                                                           
-    | | SCRATCHPAD/                                                                                                                                 
-    | | | Scratch_1.md                                                                                                                                 
-    | | README.md                                                                                                                                   
-
-
-</details>
-
-
+> the files down the tree, namely  
+> > Home.md,  
+> > browser-navigation-with-grip-running.md,  
+> > Scratch_1.md,  
+> > README.md  
+> * I can open a browser tab for each file I am working on as follows:  
+> > http://localhost:6419/qool-markdown-loop.wiki/Home.md  
+> > http://localhost:6419/qool-markdown-loop.wiki/browser-navigation-with-grip-running.md  
+> > http://localhost:6419/qool-markdown-loop/SCRATCHPAD/Scratch_1.md  
+> > http://localhost:6419/qool-markdown-loop/README.md  
+>
+> That's it! I hope this was helpful.
+>
+>
+> #### file structure on GitHub
+>    https://<i></i>github.com<i></i>/qoolixiloop  
+>    | https://<i></i>github.com<i></i>/qoolixiloop/qool-markdown-loop/wiki  
+>    | | https://<i></i>github.com<i></i>/qoolixiloop/qool-markdown-loop/wiki  
+>    | | https://<i></i>github.com<i></i>/qoolixiloop/qool-markdown-loop/wiki/browser-navigation-with-grip-running  
+>    | https://<i></i>github.com<i></i>/qoolixiloop/qool-markdown-loop  
+>    | | https://<i></i>github.com<i></i>/qoolixiloop/qool-markdown-loop/blob/master/README.md  
+>
+>
+> #### local file structure
+>    qoolixiloop_at_github/..
+>    | qool-markdown-loop.wiki/  
+>    | | Home.md  
+>    | | browser-navigation-with-grip-running.md  
+>    | qool-markdown-loop/  
+>    | | SCRATCHPAD/  
+>    | | | Scratch_1.md  
+>    | | README.md  
+>
+> 📚
+> </details>
 
 
 ### 💻 About me
