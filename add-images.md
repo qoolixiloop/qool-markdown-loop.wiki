@@ -1,9 +1,107 @@
 <h1 align="center"> qool-markdown-loop.wiki </h1>
-<h2 align="center"> How to add Images to your GitHub-Page </h2>
-coming soon
+<h2 align="center"> How to add aligned and resized Images to your GitHub-Webpage </h2>
 
 
+### 💖 Welcome Dear Friend!  
+> You are visiting the qoolixiloop **Markdown Wiki**. Please read on, if you like to find out, how you can profit from it.  
+> Enjoy!  
+> :sparkles:
 
+
+### ⏳ TL;DR
+> Here will you learn, how to embed an aligned image file into your GitHub webpage. With this solution, you can nicely place your picture wherever you want, left, centered or right. And if you want to change its size you only have to change a number. Please click the button below if you want to know, why this might an issue with Markdown.  
+
+> <details>
+> <summary> 📖  read more... </summary>
+> ⏳
+>
+> Because markdown objects will always be aligned at the left border, I added this Wiki page to propose an HTML solution, that will be recognized by GitHub's markdown parser. In case you are fine with simple left-alignment, you can of course also use a native markdown link to embed your pictures. You can do this in two different ways, which will be shown, together with my HTML solution, in the next section [Align and Resize your Pictures][50].  
+>
+> ⏳
+>
+> </details>
+
+
+### 📸 Align and resize your Pictures
+> Please click the button below to see the Markdown and the HTML way of placing your pictures.  
+> <details>
+> <summary> 📖  read more... </summary>
+> 📸
+>
+> #### The simple Markdown solution
+>
+> <details>
+> <summary> 📖  read more about the Markdown way ... </summary>
+> 📸
+>
+> 1. You can place the pattern below inside your markdown file, wherever you want your picture to be seen. The downside to this approach is, that you have your path information inside your text.  
+> > ```![some text](pictures/mypicture.png)```  
+> 2. What I generally use is the pattern below. I place the second line together with other links at the end of the file and use the first line wherever I want the picture to be seen. This has the advantage of better readability of my Markdown source text and if the path to the picture changes, I will only have to change it once inside the second line.  
+> > ```![some text][a unique number]```  
+> >
+> > ```[a unique number]: pictures/mypicture.png```  
+>
+> * ![some picture][1]
+>
+> 📸
+> </details>
+>
+> #### My HTML solution
+>
+> <details>
+> <summary> 📖  read more about the HTML way... </summary>
+> 📸
+>
+>With the HTML code below I am going to place two pictures onto the same line with some text between them, move them to the center and resize them differently.
+> ```html  
+> <p align="center">
+>  <img width="40" height="40" src="pictures/Matterhorn.png"/>  
+>  some text
+>  <img width="70" height="20" src="pictures/Matterhorn.png"/>  
+> </p>
+> ```  
+>
+> <p align="center">
+>  <img width="40" height="40" src="pictures/Matterhorn.png"/>  
+> some text
+>  <img width="70" height="20" src="pictures/Matterhorn.png"/>  
+> </p>
+>
+> And with the HTML code below I add an additional link to the picture. If you press your Ctrl-button and click on the picture, you will be redirected to my Paypal account.
+> ```html  
+> <p align="center">  
+> <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZJSNJNBGL8MVE&source=url" target="_blank">  
+>  <img width="100" height="60" src="pictures/Matterhorn.png"/>  
+> </a>  
+> </p>  
+> ```  
+>
+> <p align="center">  
+> <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZJSNJNBGL8MVE&source=url" target="_blank">  
+>  <img width="100" height="60" src="pictures/Matterhorn.png"/>  
+> </a>  
+> </p>  
+>
+> 📸
+> </details>
+> 📸
+> </details>
+
+
+### 🌎 Links
+> Please click the button below if you would like to navigate to another page of
+this repository.
+> <details>
+> <summary> 📖 click me to see the links </summary>
+> 🌎 
+>
+> [Markdown Code: Grip markdown viewer; How to access raw markdown files][1001]  
+> [Markdown Wiki: Home][1002]  
+> [Markdown Wiki: how to add a paypal button][1004]  
+> [Markdown Wiki: how to navigate your files in Browser using Grip markdown viewer][1003]  
+>
+> 🌎 
+> </details>
 
 
 ### 💻 About me
@@ -73,6 +171,8 @@ qoolixiloop, 23. Nov. 2018
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
 
+[1]: pictures/Matterhorn.png
+[50]: #-align-and-resize-your-pictures
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
 

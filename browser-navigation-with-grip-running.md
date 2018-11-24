@@ -1,5 +1,5 @@
 <h1 align="center"> qool-markdown-loop.wiki </h1>
-<h2 align="center"> How to navigate within your Browser with 'GRIP' Markdown-Viewer running </h2>
+<h2 align="center"> How to navigate to your files within your Browser with 'GRIP' Markdown-Viewer running </h2>
 
 
 ### 💖 Welcome Dear Friend!  
@@ -67,7 +67,7 @@ this repository.
 > <summary> 📖 click me to see the links </summary>
 > 🌎 
 >
-> [Markdown Code: useful Links and tip how to access raw markdown files][1001]  
+> [Markdown Code: Grip markdown viewer, how to access raw markdown files][1001]  
 > [Markdown Wiki: Home][1002]  
 > [Markdown Wiki: how to add a paypal button][1004]  
 > [Markdown Wiki: how to add aligned images][1005]  
