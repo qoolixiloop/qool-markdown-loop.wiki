@@ -3,30 +3,114 @@
 
 
 ### 💖 Welcome Dear Friend!  
-* you are visiting the qoolixiloop markdown wiki 
-* read on if you like to find out how you can profit from this page
-* enjoy!
-* :sparkles:
+> You are visiting the qoolixiloop **Markdown Wiki**. Please read on, if you like to find out, how you can profit from it.  
+> Enjoy!  
+> :sparkles:
 
 
-### ⏳ TL;DR
-I am going to show you, how to add a **paypal-button** to your GitHub webpage.
+### ⏳ TL;DR 
+> Making contributions for the general public generally is a big and often unpaid effort. Therefore, wouldn't it be nice, if those who like your hard work, were able to support you with a small thank you present? Here you will learn, how to create your own Paypal account, generate your own donate-button and embed it into your GitHub webpage.  
+> <details>
+> <summary> 📖  read more... </summary>
+> ⏳
+>
+> Because markdown objects will always be aligned at the left border, I added an HTML solution, that will be recognized by GitHub's markdown parser. In case you are fine with simple left-alignment, you can of course also use a native markdown link to embed your button.  
+>
+> ⏳
+> </details>
 
 
-![add account][51]
-![add account][52]
-![add account][53]
-![add account][54]
+### 📸 Screenshots and Instructions
+> Please click the button below, to open the instructions. You will be guided through the following four step process.  
+> <details>
+> <summary> 📖  read more... </summary>
+>
+> 📸
+>
+> ##### Create your own personal Paypal account
+>
+> <details>
+> <summary> 📖  read more... </summary>
+>
+> 📸
+>
+> First, you must access the Paypal webpage of your home country. https://www.paypal.com/ should be fine too, you will automatically be redirected. In case you do not already have a personal account, you will have to sign up first. It should not be hard to find the link. In case you prefer a free account, click Personal Account. You will only be charged for transactions. The transaction fee is about 3% plus some pennies.  
+>
+> ![add account][1]
+>
+> </details>
+>
+> ##### Log into your personal Paypal account
+>
+> <details>
+> <summary> 📖  read more... </summary>
+>
+> 📸
+>
+> Now you must log into your personal Paypal account. In case you just created it, you will have to confirm the email address and/or your mobile phone number. Just do as you are told in the email and/or sms, Paypal has just sent you.
+>
+> ![add account][2]
+>
+> </details>
+>
+> ##### Create your Paypal-Button for your own personal Paypal account
+>
+> <details>
+> <summary> 📖  read more... </summary>
+>
+> 📸
+>
+> This step only works if you are logged into your personal Paypal account. Access one of the following URLs and you should see the page on the picture below. At the top of the right box, click 'create new button' and follow the instructions. When you are asked, what kind of button, choose one of the donate-buttons. Following the instructions to the end, you should now have created your donate-button. You will need the information on the screen for the last step.  
+> https://www.paypal.com/buttons  
+> https://www.paypal.com/donate/buttons  
+>
+> ![add account][3]
+>
+> </details>
+>
+> ##### Embed your Paypal-Button into your Webpages
+>
+> <details>
+> <summary> 📖  read more... </summary>
+>
+> If everything went smoothly you should now see the picture below. The offered HTML code will not work on GitHub. You will have to click on Sharable URL and copy the address into your GitHub page. In case you like to have your button be center-aligned you can do it similar as shown below. That's it! In case you get rich, please do not forget to come back and let me know.  
+> ```html  
+> <p align="center">  
+> <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZJSNJNBGL8MVE&source=url" target="_blank">  
+>  <img src="https://www.paypalobjects.com/en_US/CH/i/btn/btn_donateCC_LG.gif"/>  
+> </a>  
+> </p>  
+> ```  
+>
+> 📸
+>
+> ![add account][4]
+>
+> </details>
+>
+> 📸
+>
+> </details>
 
-[51]: pictures/Paypal_1.png
-[52]: pictures/Paypal_2.png
-[53]: pictures/Paypal_3.png
-[54]: pictures/Paypal_4.png
 
+### 🌎 Links
+> Please click the button below, if you would like to navigate to another page of
+this repository.
+> <details>
+> <summary> 📖 click me to see the links </summary>
+> 🌎 
+>
+> [Tmux code: Script to download][1301]  
+> [Tmux Wiki: Home][1302]  
+> [Tmux Wiki: Pair- Programming][1303]  
+> [Tmux Wiki: Cheet-Sheet][1304]  
+>
+> 🌎 
+> </details>
 
 
 ### 💻 About me
-> My name is Roland Benz, I live in Zurich , Switzerland and decided spontaneously to dedicate my time and knowledge to some projects on GitHub. By clicking the button below you will get all the necessary information with respect to hiring and donations.
+> My name is Roland Benz, I live in Zurich, Switzerland and decided spontaneously to dedicate my time and knowledge to some projects on GitHub. By clicking the button below you will get all the necessary  information with respect to hiring and donations.
 >
 > <details>
 > <summary> 📖 please click me ... </summary>
@@ -92,6 +176,10 @@ qoolixiloop, 23. Nov. 2018
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
 
+[1]: pictures/Paypal_1.png
+[2]: pictures/Paypal_2.png
+[3]: pictures/Paypal_3.png
+[4]: pictures/Paypal_4.png
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
 
