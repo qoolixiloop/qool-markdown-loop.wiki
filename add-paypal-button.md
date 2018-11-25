@@ -181,6 +181,7 @@ qoolixiloop, 23. Nov. 2018
 [3]: pictures/Paypal_3.png
 [4]: pictures/Paypal_4.png
 
+
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
 
 [101]: https://github.com/qoolixiloop/qool-helloworld-loop "qool-helloworld-loop"

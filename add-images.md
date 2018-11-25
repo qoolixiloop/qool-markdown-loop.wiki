@@ -174,6 +174,7 @@ qoolixiloop, 23. Nov. 2018
 [1]: pictures/Matterhorn.png
 [50]: #-align-and-resize-your-pictures
 
+
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
 
 [101]: https://github.com/qoolixiloop/qool-helloworld-loop "qool-helloworld-loop"
