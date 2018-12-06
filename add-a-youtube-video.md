@@ -13,7 +13,8 @@
 
 > <details>
 > <summary> 📖  read more... </summary>
-> ⏳
+> ⏳  
+>  
 > In the first section, I am going to show you, how to add your video to your YouTube channel, get the needed URLs and allow your video to be embedded by another website. I made a few screenshots to get you to the right places, where you get what you need.  
 >
 > [Create your own YouTube-Channel and upload your Video][50]  
@@ -31,8 +32,8 @@
 > Please click the button below to see some screenshots, which show you, where to click, to get your two needed URLs and to allow your video to be embedded by another website.  
 > <details>
 > <summary> 📖  please click to open the instructions </summary>
-> 📸
->
+> 📸  
+>  
 > First, of course, you are going to need an account on YouTube. How to do this, is very nicely shown on this `wikihow` page.  
 > https://www.wikihow.com/Make-a-YouTube-Account  
 >
@@ -81,7 +82,8 @@ https://support.google.com/youtube/answer/1646861?hl=en
 >
 > <details>
 > <summary> 📖  please click to open the embedding instructions </summary>
->
+> 📺  
+>  
 > **Version 1)** As mentionned before, unfortunately, the iframe element  will not work out in GitHub's Markdown webpages. The HTML code below is a workaround and will add a clickable picture, which opens your video on the YouTube webpage. You can of course change the width, height, and border of the image, or remove them. You can also make your own picture, load it into a folder `image` on GitHub, and access it with `picture\your_image_name.png`
 >
 > ```html  
@@ -131,6 +133,8 @@ https://support.google.com/youtube/answer/1646861?hl=en
 > </p>  
 >  
 > That's it! I hope you enjoyed my tutorial, and it helps you add many instructive YouTube videos to your GitHub webpages. After a short break you might also want to click onto the `Links` section below, and see what else you could find useful. In case my tutorials help you to live your dream, you might also want to go to the `About Me` section or click the Paypal-button below and make me a thank you present. See you next time!
+>  
+> 📺  
 >
 > </details>
 
