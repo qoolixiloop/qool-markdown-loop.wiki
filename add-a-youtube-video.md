@@ -41,32 +41,32 @@ https://support.google.com/youtube/answer/1646861?hl=en
 >
 > Now, let us assume you have your account on YouTube created, added your own video channel and uploaded your first own video. Next we will see how you can retrieve the needed URLs, if you missed to write it down during uploading. You will need one of them to embed your video into your markdown code. You will see in the next section, what's the difference between them.  
 >
-> 1.) Log into your YouTube account.  
+> **1.)** Log into your YouTube account.  
 >  
 > ![login to youtube][1]  
 >  
-> 2.) Once logged in, first thing you see is a lot of nonsense uploaded from other people. To get to your own creations, you need to click your `personal account button` in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.   
+> **2.)** Once logged in, first thing you see is a lot of nonsense uploaded from other people. To get to your own creations, you need to click your `personal account button` in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.   
 >  
 > ![click my account button][2]  
 >
-> 3.) We can get the needed information from `My channel`. After clicking it, this is what I see next. This is what I see on my channel. Let us assume, this is your channel and you want to embed your video about pair-programming and shell-sharing. You can just click on it.  
+> **3.)** We can get the needed information from `My channel`. After clicking it, this is what I see next. This is what I see on my channel. Let us assume, this is your channel and you want to embed your video about pair-programming and shell-sharing. You can just click on it.  
 >  
 > ![my channel][3]  
 >
-> 4.) After clicking it, your video opens and you have your first URL shown above in the Browser's address bar. Copy/paste it in a text file, you will need it afterwards.  
+> **4.)** After clicking it, your video opens and you have your first URL shown above in the Browser's address bar. Copy/paste it in a text file, you will need it afterwards.  
 >  
 > ![my video, first URL][4]  
 >
-> 5.) If you scroll down a bit you see on the left the `edit video` button.
+> **5.)** If you scroll down a bit you see on the left the `edit video` button.
 > Click it to open the `YouTube Studio`.  
 >
 > ![edit button, to open youtube studio][5]  
 >
-> 6.) With `YouTube Studio`, you can do a lot of stuff to improve your video, like adding background music, subtitles and so on. What we need now is the second URL in the upper right corner. Copy/paste it in a text file, you will need it afterwards.  
+> **6.)** With `YouTube Studio`, you can do a lot of stuff to improve your video, like adding background music, subtitles and so on. What we need now is the second URL in the upper right corner. Copy/paste it in a text file, you will need it afterwards.  
 >  
 > ![youtube studio, get second url][6]  
 >
-> 7.) Next, you need to allow embedding your video, otherwise we just get an error message, when we click the link from within your GitHub page. To get there you need to open the advanced settings. At the bar above you see two buttons, `BASIC` and `ADVANCED`. Click `ADVANCED`, scroll down and then check the box to `allow embedding`.  
+> **7.)** Next, you need to allow embedding your video, otherwise we just get an error message, when we click the link from within your GitHub page. To get there you need to open the advanced settings. At the bar above you see two buttons, `BASIC` and `ADVANCED`. Click `ADVANCED`, scroll down and then check the box to `allow embedding`.  
 >  
 > ![open advanced settings][7]  
 >
@@ -82,7 +82,7 @@ https://support.google.com/youtube/answer/1646861?hl=en
 > <details>
 > <summary> 📖  please click to open the embedding instructions </summary>
 >
-> As mentionned before, unfortunately, the iframe element  will not work out in GitHub's Markdown webpages. The HTML code below is a workaround and will add a clickable picture, which opens your video on the YouTube webpage. You can of course change the width, height, and border of the image, or remove them. You can also make your own picture, load it into a folder `image` on GitHub, and access it with `picture\your_image_name.png`
+> **Version 1)** As mentionned before, unfortunately, the iframe element  will not work out in GitHub's Markdown webpages. The HTML code below is a workaround and will add a clickable picture, which opens your video on the YouTube webpage. You can of course change the width, height, and border of the image, or remove them. You can also make your own picture, load it into a folder `image` on GitHub, and access it with `picture\your_image_name.png`
 >
 > ```html  
 > <p align="center">  
@@ -98,7 +98,7 @@ https://support.google.com/youtube/answer/1646861?hl=en
 > </a>  
 > </p>  
 >
-> This code has the same result as the one above. It opens your video on the YouTube webpage.
+> **Version 2)** This code has the same result as the one above. It opens your video on the YouTube webpage.
 >
 > ```html  
 > <p align="center">  
@@ -114,7 +114,7 @@ https://support.google.com/youtube/answer/1646861?hl=en
 > </a>  
 > </p>  
 >
-> Now, this is the solution I prefer, when iframes will not be available. This opens just the video in the Browser in big format. There are no additional elements of the YouTube webpage visible. So it conveys or at least keeps some of the impression, to be still on your GitHub webpage.
+> **Version 3)** Now, this is the solution I actually prefer, when `iframes` will not be available. This opens just the video in the Browser in big format. There are no additional elements of the YouTube webpage visible. So it conveys or at least keeps some of the impression, to be still on your GitHub webpage.
 >
 > ```html  
 > <p align="center">  
