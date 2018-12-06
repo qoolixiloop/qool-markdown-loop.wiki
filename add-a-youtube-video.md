@@ -42,25 +42,32 @@ https://support.google.com/youtube/answer/1646861?hl=en
 > Now, let us assume you have your account on YouTube created, added your own video channel and uploaded your first own video. Next we will see how you can retrieve the needed URLs, if you missed to write it down during uploading. You will need one of them to embed your video into your markdown code. You will see in the next section, what's the difference between them.  
 >
 > 1.) Log into your YouTube account.  
+>  
 > ![login to youtube][1]  
->
-> 2.) Once logged in, first thing you see is a lot of nonsense uploaded from other people. To get to your own creations, you need to click your `personal account button` in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.  
+>  
+> 2.) Once logged in, first thing you see is a lot of nonsense uploaded from other people. To get to your own creations, you need to click your `personal account button` in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.   
+>  
 > ![click my account button][2]  
 >
 > 3.) We can get the needed information from `My channel`. After clicking it, this is what I see next. This is what I see on my channel. Let us assume, this is your channel and you want to embed your video about pair-programming and shell-sharing. You can just click on it.  
+>  
 > ![my channel][3]  
 >
 > 4.) After clicking it, your video opens and you have your first URL shown above in the Browser's address bar. Copy/paste it in a text file, you will need it afterwards.  
+>  
 > ![my video, first URL][4]  
 >
 > 5.) If you scroll down a bit you see on the left the `edit video` button.
 > Click it to open the `YouTube Studio`.  
+>
 > ![edit button, to open youtube studio][5]  
 >
 > 6.) With `YouTube Studio`, you can do a lot of stuff to improve your video, like adding background music, subtitles and so on. What we need now is the second URL in the upper right corner. Copy/paste it in a text file, you will need it afterwards.  
+>  
 > ![youtube studio, get second url][6]  
 >
 > 7.) Next, you need to allow embedding your video, otherwise we just get an error message, when we click the link from within your GitHub page. To get there you need to open the advanced settings. At the bar above you see two buttons, `BASIC` and `ADVANCED`. Click `ADVANCED`, scroll down and then check the box to `allow embedding`.  
+>  
 > ![open advanced settings][7]  
 >
 > That's it. The next section shows, how to embed the video in your GitHub webpage.  
@@ -122,6 +129,8 @@ https://support.google.com/youtube/answer/1646861?hl=en
 > <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>
 > </p>  
+>  
+> That's it! I hope you enjoyed my tutorial, and it helps you add many instructive YouTube videos to your GitHub webpages. After a short break you might also want to click onto the `Links` section below, and see what else you could find useful. In case my tutorials help you to live your dream, you might also want to go to the `About Me` section or click the Paypal-button below and make me a thank you present. See you next time!
 >
 > </details>
 
