@@ -52,7 +52,7 @@
 > <summary> 📖  read more about the HTML way... </summary>
 > 📸
 >
->With the HTML code below I am going to place two pictures onto the same line with some text between them, move them to the center and resize them differently.
+>With the HTML code below I am going to place two pictures onto the same line with some text between them, move them to the center and resize them differently.  
 > ```html  
 > <p align="center">
 >  <img width="40" height="40" src="pictures/Matterhorn.png"/>  
@@ -67,7 +67,7 @@
 >  <img width="70" height="20" src="pictures/Matterhorn.png"/>  
 > </p>
 >
-> And with the HTML code below I add an additional link to the picture. If you press your Ctrl-button and click on the picture, you will be redirected to my Paypal account.
+> And with the HTML code below I add an additional link to the picture. If you press your Ctrl-button and click on the picture, you will be redirected to my Paypal account.  
 > ```html  
 > <p align="center">  
 > <a href="https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=ZJSNJNBGL8MVE&source=url" target="_blank">  

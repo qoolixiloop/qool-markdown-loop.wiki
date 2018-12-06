@@ -1,5 +1,5 @@
 <h1 align="center"> qool-markdown-loop.wiki </h1>
-<h2 align="center"> How to a YouTube-Video to your GitHub-Webpage </h2>
+<h2 align="center"> How to add your video to YouTube and then embed it in your GitHub webpage </h2>
 
 
 ### 💖 Welcome Dear Friend!  
@@ -9,35 +9,120 @@
 
 
 ### ⏳ TL;DR
-> Here will you learn, how to embed a YouTube-Video into your GitHub webpage. Please click the button below...  
+> Here will you learn, how to add your video to YouTube and then embed it into your GitHub webpage. Please click the button below to read more.  
 
 > <details>
 > <summary> 📖  read more... </summary>
 > ⏳
+> In the first section, I am going to show you, how to add your video to your YouTube channel, get the needed URLs and allow your video to be embedded by another website. I made a few screenshots to get you to the right places, where you get what you need.  
 >
-> ...in the next section [Embed a YouTube Video into your GitHub-Webpage][50].  
+> [Create your own YouTube-Channel and upload your Video][50]  
+>
+>In the second section, I am going to show you the needed code to embed your video into your GitHub webpage. The HTML code you are offered from YouTube, when uploading a video contains an iframe element, which unfortunately, will not be recoginized by GitHub's Markdown parser. We need therefore another solution.
+>
+> [Embed your YouTube Video hosted on YouTube into your GitHub-Webpage][51]  
 >
 > ⏳
 >
 > </details>
 
 
-### 📸 Embed a YouTube Video into your GitHub-Webpage
-> Please click the button below to see the Markdown and the HTML way of placing your pictures.  
+### 📸 Create your own Youtube-Channel and upload your Video
+> Please click the button below to see some screenshots, which show you, where to click, to get your two needed URLs and to allow your video to be embedded by another website.  
 > <details>
-> <summary> 📖  read more... </summary>
+> <summary> 📖  please click to open the instructions </summary>
 > 📸
 >
-> #### The simple Markdown solution
+> First, of course, you are going to need an account on YouTube. How to do this, is very nicely shown on this `wikihow` page.  
+> https://www.wikihow.com/Make-a-YouTube-Account  
 >
-> <details>
-> <summary> 📖  read more about the Markdown way ... </summary>
-> 📸
+> Once an account exists, you can add your own video channel or channels to it. That should be straightforward. In case you need help, visit this google page.  
+https://support.google.com/youtube/answer/1646861?hl=en  
 >
+> Now, let us assume you have your account on YouTube created, added your own video channel and uploaded your first own video. Next we will see how you can retrieve the needed URLs, if you missed to write it down during uploading. You will need one of them to embed your video into your markdown code. You will see in the next section, what's the difference between them.  
+>
+> 1.) Log into your YouTube account.  
+> ![login to youtube][1]  
+>
+> 2.) Once logged in, first thing you see is a lot of nonsense uploaded from other people. To get to your own creations, you need to click your `personal account button` in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.  
+> ![click my account button][2]  
+>
+> 3.) We can get the needed information from `My channel`. After clicking it, this is what I see next. This is what I see on my channel. Let us assume, this is your channel and you want to embed your video about pair-programming and shell-sharing. You can just click on it.  
+> ![my channel][3]  
+>
+> 4.) After clicking it, your video opens and you have your first URL shown above in the Browser's address bar. Copy/paste it in a text file, you will need it afterwards.  
+> ![my video, first URL][4]  
+>
+> 5.) If you scroll down a bit you see on the left the `edit video` button.
+> Click it to open the `YouTube Studio`.  
+> ![edit button, to open youtube studio][5]  
+>
+> 6.) With `YouTube Studio`, you can do a lot of stuff to improve your video, like adding background music, subtitles and so on. What we need now is the second URL in the upper right corner. Copy/paste it in a text file, you will need it afterwards.  
+> ![youtube studio, get second url][6]  
+>
+> 7.) Next, you need to allow embedding your video, otherwise we just get an error message, when we click the link from within your GitHub page. To get there you need to open the advanced settings. At the bar above you see two buttons, `BASIC` and `ADVANCED`. Click `ADVANCED`, scroll down and then check the box to `allow embedding`.  
+> ![open advanced settings][7]  
+>
+> That's it. The next section shows, how to embed the video in your GitHub webpage.  
 >
 > 📸
 > </details>
-> 📸
+
+
+### 📺 Embed your YouTube Video hosted on YouTube in your GitHub-Webpage
+> Please click the button below to see the video, showing a Tmate Shared Session between three Laptops. Two are starting a pair-programming session and one person is just watching.
+>
+> <details>
+> <summary> 📖  please click to open the embedding instructions </summary>
+>
+> As mentionned before, unfortunately, the iframe element  will not work out in GitHub's Markdown webpages. The HTML code below is a workaround and will add a clickable picture, which opens your video on the YouTube webpage. You can of course change the width, height, and border of the image, or remove them. You can also make your own picture, load it into a folder `image` on GitHub, and access it with `picture\your_image_name.png`
+>
+> ```html  
+> <p align="center">  
+> <a href="https://www.youtube.com/watch?feature=player_embedded&v=iTpWkH50gYY" target="_blank">  
+> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> </a>  
+> </p>  
+> ```
+>
+> <p align="center">  
+> <a href="https://www.youtube.com/watch?feature=player_embedded&v=iTpWkH50gYY" target="_blank">  
+> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> </a>  
+> </p>  
+>
+> This code has the same result as the one above. It opens your video on the YouTube webpage.
+>
+> ```html  
+> <p align="center">  
+> <a href="https://youtu.be/iTpWkH50gYY" target="_blank">  
+> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> </a>  
+> </p>  
+> ```
+>
+> <p align="center">  
+> <a href="https://youtu.be/iTpWkH50gYY" target="_blank">  
+> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> </a>  
+> </p>  
+>
+> Now, this is the solution I prefer, when iframes will not be available. This opens just the video in the Browser in big format. There are no additional elements of the YouTube webpage visible. So it conveys or at least keeps some of the impression, to be still on your GitHub webpage.
+>
+> ```html  
+> <p align="center">  
+> <a href="https://www.youtube.com/embed/iTpWkH50gYY" target="_blank">  
+> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> </a>
+> </p>  
+> ```
+>
+> <p align="center">  
+> <a href="https://www.youtube.com/embed/iTpWkH50gYY" target="_blank">  
+> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> </a>
+> </p>  
+>
 > </details>
 
 
@@ -118,14 +203,22 @@ this repository.
 </p>
 
 ------------------------
-qoolixiloop, 2. Dec. 2018  
+qoolixiloop, 7. Dec. 2018  
 
 
 
 
 [//]: # (links only needed for 'qool-tmux-loop.wiki')
 
-[50]: #-embed-a-youtube-video-into-your-github-webpage
+[1]: pictures/Youtube_1.png
+[2]: pictures/Youtube_2.png
+[3]: pictures/Youtube_3.png
+[4]: pictures/Youtube_4.png
+[5]: pictures/Youtube_5.png
+[6]: pictures/Youtube_6.png
+[7]: pictures/Youtube_7.png
+[50]: #-create-your-own-youtube-channel-and-upload-your-video
+[51]: #-embed-your-youtube-video-hosted-on-youtube-in-your-github-webpage
 
 
 [//]: # (github.com links of 'Code: README.md' and 'Wiki: Home.md')
@@ -180,6 +273,7 @@ qoolixiloop, 2. Dec. 2018
 [1003]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/browser-navigation-with-grip-running
 [1004]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-paypal-button
 [1005]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-images
+[1006]: https://github.com/qoolixiloop/qool-markdown-loop/wiki/add-a-youtube-video
 [1303]: https://github.com/qoolixiloop/qool-tmux-loop/wiki/pair-programming-with-tmate
 [1304]: https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-cheet-sheet
 [1305]: https://github.com/qoolixiloop/qool-tmux-loop/wiki/tmux-start-up-script
