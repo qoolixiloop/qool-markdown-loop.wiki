@@ -40,34 +40,50 @@
 > Once an account exists, you can add your own video channel or channels to it. That should be straightforward. In case you need help, visit this google page.  
 https://support.google.com/youtube/answer/1646861?hl=en  
 >
-> Now, let us assume you have your account on YouTube created, added your own video channel and uploaded your first own video. Next we will see how you can retrieve the needed URLs, if you missed to write it down during uploading. You will need one of them to embed your video into your markdown code. You will see in the next section, what's the difference between them.  
+> **A.1.)** Now, let us assume you have your account on YouTube created, added your own video channel and would like to upload your video to YouTube. In the upper left corner click the camera icon with the plus sign, and you will see the following image You can drag and drop your files into the window or click into the window and then select them from your filesystem.  
+>  
+> ![upload a video][8]  
+>  
+> **A.2.)** Next while the video is uploading you can add a Titel, Descriptions and Tags. While you are waiting you can also click the `advanced settings` button in the menu bar above, and change some default settings. Here you must e.g. make your video embedable. This is also explained below at `B.7`.  
+>  
+> ![upload a video][9]  
 >
-> **1.)** Log into your YouTube account.  
+> **A.3.)** When uploading is finished you get informed with the following image. This is your URL information you need, to embed the video in your GitHub website.  
+>  
+> ![upload a video][10]  
+>
+> **A.4.)**  If you click the `Embed` button, you get the HTML code with an iframe element. Unfortunately, this does not work out with Github's Markdown parser.  
+>
+> ![upload a video][11]  
+>
+> Next we will see how you can retrieve the needed URLs, if you missed to write it down during uploading. You will need one of them to embed your video into your markdown code. You will see in the next section, what's the difference between them.  
+>
+> **B.1.)** Log into your YouTube account.  
 >  
 > ![login to youtube][1]  
 >  
-> **2.)** Once logged in, first thing you see is a lot of nonsense uploaded from other people. To get to your own creations, you need to click your `personal account button` in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.   
+> **B.2.)** Once logged in, first thing you see is a lot of content uploaded from other people. To get to your own creations, you need to click your `personal account` button in the  upper right corner. The window that opens contains a dropdown menu. Here, two items are useful: `My channel` and `YouTube Studio`.   
 >  
 > ![click my account button][2]  
 >
-> **3.)** We can get the needed information from `My channel`. After clicking it, this is what I see next. This is what I see on my channel. Let us assume, this is your channel and you want to embed your video about pair-programming and shell-sharing. You can just click on it.  
+> **B.3.)** We can get the needed information from `My channel`. After clicking it, this is what I see next. This is what I see on my channel. Let us assume, this is your channel and you want to embed your video about pair-programming and shell-sharing. You can just click on it.  
 >  
 > ![my channel][3]  
 >
-> **4.)** After clicking it, your video opens and you have your first URL shown above in the Browser's address bar. Copy/paste it in a text file, you will need it afterwards.  
+> **B.4.)** After clicking it, your video opens and you have your first URL shown above in the Browser's address bar. Copy/paste it in a text file, you will need it afterwards.  
 >  
 > ![my video, first URL][4]  
 >
-> **5.)** If you scroll down a bit you see on the left the `edit video` button.
+> **B.5.)** If you scroll down a bit you see on the left the `edit video` button.
 > Click it to open the `YouTube Studio`.  
 >
 > ![edit button, to open youtube studio][5]  
 >
-> **6.)** With `YouTube Studio`, you can do a lot of stuff to improve your video, like adding background music, subtitles and so on. What we need now is the second URL in the upper right corner. Copy/paste it in a text file, you will need it afterwards.  
+> **B.6.)** With `YouTube Studio`, you can do a lot of stuff to improve your video, like adding background music, subtitles and so on. What we need now is the second URL in the upper right corner. Copy/paste it in a text file, you will need it afterwards.  
 >  
 > ![youtube studio, get second url][6]  
 >
-> **7.)** Next, you need to allow embedding your video, otherwise we just get an error message, when we click the link from within your GitHub page. To get there you need to open the advanced settings. At the bar above you see two buttons, `BASIC` and `ADVANCED`. Click `ADVANCED`, scroll down and then check the box to `allow embedding`.  
+> **B.7.)** Next, you need to allow embedding your video, otherwise we just get an error message, when we click the link from within your GitHub page. To get there you need to open the advanced settings. At the bar above you see two buttons, `BASIC` and `ADVANCED`. Click `ADVANCED`, scroll down and then check the box to `allow embedding`.  
 >  
 > ![open advanced settings][7]  
 >
@@ -88,15 +104,15 @@ https://support.google.com/youtube/answer/1646861?hl=en
 >
 > ```html  
 > <p align="center">  
-> <a href="https://www.youtube.com/watch?feature=player_embedded&v=iTpWkH50gYY" target="_blank">  
-> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> <a href="https://www.youtube.com/watch?feature=player_embedded&v=4GonfNN4w0s" target="_blank">  
+> <img src="http://img.youtube.com/vi/4GonfNN4w0s/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>  
 > </p>  
 > ```
 >
 > <p align="center">  
-> <a href="https://www.youtube.com/watch?feature=player_embedded&v=iTpWkH50gYY" target="_blank">  
-> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> <a href="https://www.youtube.com/watch?feature=player_embedded&v=4GonfNN4w0s" target="_blank">  
+> <img src="http://img.youtube.com/vi/4GonfNN4w0s/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>  
 > </p>  
 >
@@ -104,15 +120,15 @@ https://support.google.com/youtube/answer/1646861?hl=en
 >
 > ```html  
 > <p align="center">  
-> <a href="https://youtu.be/iTpWkH50gYY" target="_blank">  
-> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> <a href="https://youtu.be/4GonfNN4w0s" target="_blank">  
+> <img src="http://img.youtube.com/vi/4GonfNN4w0s/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>  
 > </p>  
 > ```
 >
 > <p align="center">  
-> <a href="https://youtu.be/iTpWkH50gYY" target="_blank">  
-> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> <a href="https://youtu.be/4GonfNN4w0s" target="_blank">  
+> <img src="http://img.youtube.com/vi/4GonfNN4w0s/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>  
 > </p>  
 >
@@ -120,15 +136,15 @@ https://support.google.com/youtube/answer/1646861?hl=en
 >
 > ```html  
 > <p align="center">  
-> <a href="https://www.youtube.com/embed/iTpWkH50gYY" target="_blank">  
-> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> <a href="https://www.youtube.com/embed/4GonfNN4w0s" target="_blank">  
+> <img src="http://img.youtube.com/vi/4GonfNN4w0s/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>
 > </p>  
 > ```
 >
 > <p align="center">  
-> <a href="https://www.youtube.com/embed/iTpWkH50gYY" target="_blank">  
-> <img src="http://img.youtube.com/vi/iTpWkH50gYY/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
+> <a href="https://www.youtube.com/embed/4GonfNN4w0s" target="_blank">  
+> <img src="http://img.youtube.com/vi/4GonfNN4w0s/0.jpg" alt="Tmate Pair-Programming" width="50" height="50" border="5" />  
 > </a>
 > </p>  
 >  
@@ -230,6 +246,10 @@ qoolixiloop, 7. Dec. 2018
 [5]: pictures/Youtube_5.png
 [6]: pictures/Youtube_6.png
 [7]: pictures/Youtube_7.png
+[8]: pictures/Youtube_8.png
+[9]: pictures/Youtube_9.png
+[10]: pictures/Youtube_10.png
+[11]: pictures/Youtube_11.png
 [50]: #-create-your-own-youtube-channel-and-upload-your-video
 [51]: #-embed-your-youtube-video-hosted-on-youtube-in-your-github-webpage
 
