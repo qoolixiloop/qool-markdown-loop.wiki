@@ -44,7 +44,7 @@ https://support.google.com/youtube/answer/1646861?hl=en
 >  
 > ![upload a video][8]  
 >  
-> **A.2.)** Next while the video is uploading you can add a Titel, Descriptions and Tags. While you are waiting you can also click the `advanced settings` button in the menu bar above, and change some default settings. Here you must e.g. make your video embedable. This is also explained below at `B.7`.  
+> **A.2.)** Next while the video is uploading you can add a Titel, Descriptions and Tags. While you are waiting you can also click the `advanced settings` button in the menu bar above, and change some default settings. Here you must e.g. make your video embeddable. This is also explained below at `B.7`.  
 >  
 > ![upload a video][9]  
 >
